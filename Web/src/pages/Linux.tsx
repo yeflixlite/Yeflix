@@ -60,7 +60,7 @@ export default function Linux() {
       <main className="mx-auto w-full max-w-6xl px-4 py-14 sm:px-6">
         <div className="max-w-2xl">
           <span className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.05] px-3 py-1 text-xs font-medium text-white/60">
-            <Terminal className="h-3.5 w-3.5" /> Linux · v{release.version} build {release.build}
+            <Terminal className="h-3.5 w-3.5" /> Linux · v{release.version}
           </span>
           <h1 className="mt-5 text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
             Descargar para Linux

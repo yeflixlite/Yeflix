@@ -11,8 +11,8 @@ const features = [
   },
   {
     icon: WifiOff,
-    title: 'Descargas offline',
-    text: 'Guarda películas y episodios para verlos sin conexión.',
+    title: 'Descargas offline en Windows y Linux',
+    text: 'Guarda películas y episodios para verlos sin conexión en Windows y Linux.',
   },
   {
     icon: Puzzle,

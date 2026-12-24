@@ -34,7 +34,7 @@ export default function DownloadButtons() {
         Descargar para Linux
       </Link>
       <span className="sr-only">
-        Versión {release.version} build {release.build}
+        Versión {release.version}
       </span>
     </div>
   );

@@ -30,7 +30,7 @@ const faqs = [
   },
   {
     q: '¿La app se actualiza sola?',
-    a: `Yeflix comprueba si hay versiones nuevas y te avisa. La versión actual es ${release.version} (build ${release.build}); puedes ver todas las versiones en GitHub Releases.`,
+    a: `Yeflix comprueba si hay versiones nuevas y te avisa. La versión actual es ${release.version}; puedes ver todas las versiones en GitHub Releases.`,
   },
   {
     q: '¿Cómo agrego las extensiones?',

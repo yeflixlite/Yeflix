@@ -79,7 +79,7 @@ export default function Hero() {
       <div className="relative mx-auto flex w-full max-w-5xl flex-col items-center px-4 pb-16 pt-20 text-center sm:px-6 sm:pt-28">
         <span className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.05] px-3.5 py-1.5 text-xs font-medium text-white/70">
           <Sparkles className="h-3.5 w-3.5 text-brand-strong" />
-          Versión {release.version} · build {release.build}
+          Versión {release.version}
         </span>
 
         <h1 className="mt-6 max-w-3xl text-4xl font-extrabold leading-[1.05] tracking-tight text-white sm:text-6xl md:text-7xl">
